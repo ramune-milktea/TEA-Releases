@@ -6,9 +6,9 @@ TEA（TouhouEvasionAdaptive）は、スティックの動きを東方原作用�
 
 **[ダウンロード・更新履歴](https://github.com/ramune-milktea/TEA-Releases/releases)**
 
-## 使い方（汎用β002）
+## 使い方（β0.0.1）
 
-1. リリースページで **tea-general-beta-002.zip** を選び、「すべて展開」します。緑の「Code」から取得するZIPや「Source code」にはアプリが入っていません。
+1. リリースページの「Assets」で **TEA本体のZIP** を選び、「すべて展開」します。緑の「Code」から取得するZIPや「Source code」にはアプリが入っていません。
 2. コントローラーを接続し、展開したフォルダーの **TEA.exe** を起動します。DLLなどの同梱ファイルはそのままにしてください。
 3. 東方を起動して、TEAがプレイする作品に適用されたことを確認します。東方錦上京ではゲームを先に起動しても使えます。
 
